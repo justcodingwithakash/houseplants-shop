@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Houseplants Shop</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    h1 { color: #2e7d32; }
+    .products { display: flex; flex-wrap: wrap; }
+    .card {
+      border: 1px solid #ccc;
+      padding: 10px;
+      margin: 10px;
+      width: 180px;
+      text-align: center;
+      border-radius: 6px;
+    }
+    button { padding: 6px 10px; margin-top: 8px; cursor: pointer; }
+    #cartCount { font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Green Haven Houseplants</h1>
+  <p>Cart items: <span id="cartCount">0</span></p>
+
+  <div id="products" class="products"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
